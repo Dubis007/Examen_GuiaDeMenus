@@ -13,4 +13,9 @@ La cocina Peruana es famosa por sus sabores maritimos, basados en ingredientes d
 - Agua con gas.
 - Inca cola.
 
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Peruano
+Rama Peruana
+
 
