@@ -12,3 +12,8 @@ La cocina Chilena es famosa por sus sabores frescos y auténticos, basados en in
 - Vino gato negro.
 - Limonada de flor de jamaica.
 - Té negro helado.
+
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Chileno
+Rama Chilena
