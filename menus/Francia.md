@@ -13,5 +13,9 @@ La cocina Francesa es famosa por sus sabores auténticos, basados en ingrediente
 - Agua con gas.
 - Agua con azucar.
 
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Frances
+Rama Francesa
 
 ​
