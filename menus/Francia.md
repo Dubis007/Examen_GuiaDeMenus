@@ -7,4 +7,11 @@ La cocina Francesa es famosa por sus sabores auténticos, basados en ingrediente
 - **Pizza de queso**: Masa fina cubierta con tomate y mozzarella.
 - **Pasta Carbonara**: Espaguetis en salsa de huevo, queso pecorino, panceta y pimienta.
 - **Risotto al Funghi**: Arroz cremoso con setas.
+
+## Bebidas Recomendadas
+- Gaseosa kola roman.
+- Agua con gas.
+- Agua con azucar.
+
+
 ​
