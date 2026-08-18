@@ -13,3 +13,9 @@ La cocina Panameña es famosa por sus sabores frescos y maritimos.
 - Limonada de coco.
 - Limonada de liche.
 
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Panameño
+Rama Panameña
+
+
