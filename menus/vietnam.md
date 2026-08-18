@@ -13,3 +13,8 @@ La cocina Vietnamita es famosa por sus sabores cargados de especies que elevan e
 - Café con leche.
 - Agua fiji.
 ​
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Vietnamita
+Rama Vietnamita
+
