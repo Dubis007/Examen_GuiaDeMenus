@@ -7,3 +7,8 @@ La cocina Japonesa es famosa por sus sabores conservadores, que vienen con siglo
 - **Sopa**: Sopa de pastas artesanal.
 - **Ramen**: Sopa con pastas, huevo, cerdo y un toque picante.
 - **Cerdo al vapor**: Cerdo al vapor durante 10 horas con especies y wasabi.
+
+## Bebidas Recomendadas
+- matcha.
+- Agua con azucar morena.
+- Aguapanela.
