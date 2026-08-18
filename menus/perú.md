@@ -8,4 +8,9 @@ La cocina Peruana es famosa por sus sabores maritimos, basados en ingredientes d
 - **Ceviche de camarón 2**: Ceviche de camaron tradicional con cebolla y cangrejo
 - **Ceviche de camarón 3**: Ceviche de camaron tradicional con pulpo y almeja
 
+## Bebidas Recomendadas
+- Te verde.
+- Agua con gas.
+- Inca cola.
+
 
