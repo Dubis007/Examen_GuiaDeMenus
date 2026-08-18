@@ -12,3 +12,8 @@ La cocina Japonesa es famosa por sus sabores conservadores, que vienen con siglo
 - matcha.
 - Agua con azucar morena.
 - Aguapanela.
+
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Japones
+Rama Japonesa
