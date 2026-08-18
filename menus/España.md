@@ -12,3 +12,8 @@ La cocina Española es famosa por sus sabores, basados en ingredientes simples c
 - Cerveza Estrella galicia.
 - Agua con gas.
 - Vino blanco.
+
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Español
+Rama Española
