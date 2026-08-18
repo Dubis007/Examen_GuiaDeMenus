@@ -12,3 +12,8 @@ La cocina Americana es famosa por sus sabores intensos, basados en productos pro
 - Coca Cola 600 ml.
 - Malteada de chocolate.
 - Gatorade Azul.
+
+## Consejos
+- Añade o elimina ingredientes a tú gusto para mejorar experiencia
+- Acompaña de una de estas bebidas para sentirte como un verdadero Americano
+Rama Americana
