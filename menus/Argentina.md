@@ -7,3 +7,8 @@ La cocina Argentina es famosa por sus sabores auténticos, basados en embutidos 
 - **Choripan**: Pan de perro, chorizo argentino, queso y chimichurri.
 - **Empanadas**: Empanadas en rellenas de carne al barril con queso y chorizo de cerdo.
 - **Asado**: Parilla en la mesa con 5 tipos de cortes de carne de la mas alta calidad. 
+
+## Bebidas Recomendadas
+- Vino tinto.
+- Mate.
+- Café.
