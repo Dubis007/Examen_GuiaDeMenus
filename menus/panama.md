@@ -3,3 +3,7 @@
 ## Descripción
 La cocina Panameña es famosa por sus sabores frescos y maritimos.
 
+## Platos Principales
+- **ceviche de cangrejo**: Salsa rosada con cangrejo hervido y especias.
+- **Pasta con camaron**: Espaguetis en salsa de huevo, queso pecorino, camaron y pimienta.
+- **Arroz con portobelo**: Arroz cremoso con setas portobelo.
